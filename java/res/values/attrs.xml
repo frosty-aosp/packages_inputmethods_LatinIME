@@ -20,6 +20,8 @@
 
 <resources>
     <declare-styleable name="KeyboardTheme">
+        <!-- Icon tint color applied to theme-neutral (white) key icons -->
+        <attr name="keyIconTint" format="color" />
         <!-- InputView style -->
         <attr name="inputViewStyle" format="reference" />
         <!-- Keyboard style -->
@@ -241,6 +243,7 @@
             <enum name="LXXLight" value="3" />
             <enum name="LXXDark" value="4" />
             <enum name="You" value="6" />
+            <enum name="OLED" value="7" />
         </attr>
         <!-- Touch position correction -->
         <attr name="touchPositionCorrectionData" format="reference" />
@@ -282,6 +285,7 @@
         <attr name="iconImeKey" format="reference" />
         <attr name="iconEmojiActionKey" format="reference" />
         <attr name="iconEmojiNormalKey" format="reference" />
+        <attr name="iconClipboardPasteKey" format="reference" />
     </declare-styleable>
 
     <declare-styleable name="Keyboard_GridRows">
@@ -326,6 +330,8 @@
         </attr>
         <!-- The label, icon to display on the key. And code, outputText of the key. -->
         <attr name="keySpec" format="string" />
+        <!-- Overrides the uppercase format of keySpec. -->
+        <attr name="keySpecUpper" format="string" />
         <!-- The hint label to display on the key in conjunction with the label. -->
         <attr name="keyHintLabel" format="string" />
         <!-- The vertical adjustment of key hint label in proportion to its height. -->
